@@ -6,5 +6,5 @@ Camera Resolution: 720p
 Battery Capacity: 6000 mAh
 Wheel Diameter: 200 mm
 Sensor Mode: Basic
-Telemetry Interval: 10 seconds
+Telemetry Interval: 1 seconds
 Controller:Arduino or ESP32, plus Raspberry Pi for video
