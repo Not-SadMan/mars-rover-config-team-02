@@ -1,0 +1,4 @@
+Member 1
+Feature: Navigation Mode Update
+Navigation Mode : Autonomous
+Repository: mars-rover-config-team-02
