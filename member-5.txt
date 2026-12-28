@@ -1,0 +1,9 @@
+Member: 5
+Role: Developer
+Project: Mars Rover Configuration Management
+
+Assigned Feature:
+Updated camera resolution to 1080p.
+
+Branch:
+camera-update
