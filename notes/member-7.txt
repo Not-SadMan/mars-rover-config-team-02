@@ -1,0 +1,4 @@
+Member 7
+Feature: Wheel Update
+Wheel Diameter: 250 mm
+Repository: mars-rover-config-team-02
